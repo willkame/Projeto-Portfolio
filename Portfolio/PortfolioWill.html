@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>William Heleno | Portfólio</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link href='"C:\Users\tarde.cetafaju\Desktop\Portfolio de Will\Portfolio\css\estilo.css"' rel='stylesheet'>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home" class="logo">Portfólio</a>
+            
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trabalhos">Trabalhos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <div class="menu-icon">
+                <i class='bx bx-menu'></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="home-content">
+                <h1>Olá, meu nome é <span>William Heleno</span> de Sá Santos</h1>
+                <p>Tenho 16 anos e esse é meu portfólio, com alguns dos meus trabalhos no curso de desenvolvimento de sistemas, você pode me contatar no fim do site!</p>
+            </div>
+        </section>
+
+        <section id="trabalhos">
+            <h2 class="section-title">Meus <span>Trabalhos</span></h2>
+            
+            <div class="post-form-container">
+                <h3>Adicionar Novo Trabalho</h3>
+                <form id="addPostForm">
+                    <div class="input-group">
+                        <label for="postImage">Selecione uma imagem:</label>
+                        <input type="file" id="postImage" accept="image/*" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="postText">Descrição do trabalho:</label>
+                        <textarea id="postText" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Publicar Trabalho</button>
+                </form>
+            </div>
+
+            <div id="postsContainer" class="posts-grid">
+                </div>
+        </section>
+
+        <section id="contato">
+             <h2 class="section-title">Entre em <span>Contato</span></h2>
+             <p>Clique no botão abaixo para ver meu e-mail.</p>
+             <button id="contactButton" class="btn">Mostrar E-mail</button>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
